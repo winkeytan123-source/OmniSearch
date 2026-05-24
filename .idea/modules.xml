@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../deepAgentsTest/.idea/deepAgentsTest.iml" filepath="$PROJECT_DIR$/../deepAgentsTest/.idea/deepAgentsTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/deep_search_pro.iml" filepath="$PROJECT_DIR$/.idea/deep_search_pro.iml" />
+    </modules>
+  </component>
+</project>
